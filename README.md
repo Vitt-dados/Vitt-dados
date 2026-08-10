@@ -2,7 +2,7 @@
 
 **`Analista de BI e Dados | People Analytics | Engenharia de Dados`**
 
-Brasiliense, formado em Análise e Desenvolvimento de Sistemas pela UCB. Especialista em transformar dados brutos em decisões estratégicas, com foco em People Analytics, Finanças e Governança de Dados. Atualmente expandindo competências em Engenharia de Dados para dominar o ciclo completo: da ingestão à visualização.
+Brasiliense, formado em Análise e Desenvolvimento de Sistemas pela UCB. Habilidade em transformar dados brutos em decisões estratégicas, com foco em People Analytics. Atualmente expandindo competências em Engenharia de Dados para dominar o ciclo completo: da ingestão à visualização.
 
 Atualmente desenvolvendo projetos de análise de:
 - 📊 **Turnover e Absenteísmo** - Identificação de padrões e fatores de risco
